@@ -2,12 +2,7 @@ Welcome to the SuperBowl2017 wiki!
 
 This is my effort at teaching myself twitter streaming using Python
 
-`# -*- coding: utf-8 -*-
-"""
-Created on Wed Dec 07 14:01:15 2016
-
-@author: Rachael
-"""
+```
 
 import sys
 import tweepy
@@ -60,4 +55,4 @@ class CustomStreamListener(tweepy.StreamListener):
 
 sapi = tweepy.streaming.Stream(auth, CustomStreamListener(api))
 sapi.filter(track=['Brady','Goodell','Belichick'])
-`
+```
